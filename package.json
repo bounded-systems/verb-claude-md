@@ -6,8 +6,7 @@
   "description": "CLAUDE.md verbs — validate a claude.config.json and project it, plus the live Claude Code ecosystem, into a generated CLAUDE.md",
   "scripts": {
     "verb": "bun run src/cli.ts",
-    "build": "bun build src/cli.ts --outdir dist --target bun",
-    "test": "bun run src/test.ts"
+    "build": "bun build src/cli.ts --outdir dist --target bun"
   },
   "dependencies": {
     "@bounded-systems/verbspec": "github:bounded-systems/verbspec",

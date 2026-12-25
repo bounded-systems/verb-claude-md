@@ -2,7 +2,7 @@
 
 CLAUDE.md verbs, authored once as typed
 [verbspec](https://github.com/bounded-systems/verbspec) specs and projected to
-CLI, MCP, Anthropic tool-use and OpenAPI.
+CLI and MCP.
 
 A `CLAUDE.md` has two halves: an **authored** half (edit-tool rules, PR norms,
 local-tool notes — a `claude.config.json`) and a **live** half (the skills,
